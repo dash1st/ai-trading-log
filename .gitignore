@@ -5,3 +5,6 @@ venv/
 *.log
 trading_log/site/
 *.pem
+
+# saved chat pages show the account and private chat titles
+*Gemini*.html
